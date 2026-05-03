@@ -1,11 +1,11 @@
-import API_URL from "../utils/axios.utils"
+import axios from "../utils/axios.utils"
 
-const createPost = (data) => API_URL.post("/posts", data)
+const createPost = (data) => axios.post("/posts", data)
 
-const getPost = () => API_URL.get("/posts")
+const getPost = () => axios.get("/posts")
 
-const updatePost = (id, data) => API_URL.put(`/posts/${id}`, data)
+const updatePost = (id, data) => axios.put(`/posts/${id}`, data)
 
-const deletePost = (id) => API_URL.delete(`/posts/${id}`)
+const deletePost = (id) => axios.delete(`/posts/${id}`)
 
 export { createPost, getPost, updatePost, deletePost }
